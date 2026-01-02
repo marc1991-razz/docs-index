@@ -1,0 +1,36 @@
+{
+  "tenant": "empresa-demo",
+  "generatedAt": "2026-01-02T12:00:00Z",
+  "documents": [
+    {
+      "id": "PRT-SEG-001",
+      "title": "Procedimiento trabajo en altura",
+      "type": "Procedimiento",
+      "area": "Seguridad",
+      "version": "1.2",
+      "status": "VIGENTE",
+      "updatedAt": "2026-01-01",
+      "sha256": "abc123",
+      "file": {
+        "name": "PRT-SEG-001_v1.2.pdf",
+        "url": "https://example.com/PRT-SEG-001_v1.2.pdf",
+        "sizeBytes": 483920
+      }
+    },
+    {
+      "id": "PLN-CIV-010",
+      "title": "Plano sala bombas 3",
+      "type": "Plano",
+      "area": "Obras Civiles",
+      "version": "2.3",
+      "status": "VIGENTE",
+      "updatedAt": "2025-12-20",
+      "sha256": "def456",
+      "file": {
+        "name": "PLN-CIV-010_v2.3.pdf",
+        "url": "https://example.com/PLN-CIV-010_v2.3.pdf",
+        "sizeBytes": 912332
+      }
+    }
+  ]
+}
